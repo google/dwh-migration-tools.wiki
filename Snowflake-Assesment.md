@@ -8,7 +8,7 @@ The extraction is done using the DWH Dumper tool which is a part of this project
 
 ## Lite Extraction
 
-This guide covers the simplest case of using DWH Dumper for Snowflake.
+This section covers the simplest case of using DWH Dumper for Snowflake.
 
 Data will be collected using the `snowflake-lite` connector. This is a standalone connector, meaning that no other connector needs to be used with it.
 
