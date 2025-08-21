@@ -4,4 +4,4 @@ This section explains how to extract the necessary information from Snowflake wi
 
 ### DWH Dumper
 
-The extraction is done using the open-source DWH Dumper tool maintained by Google. To obtain the tool, download the ZIP from [Releases](https://github.com/google/dwh-migration-tools/releases/).
+The extraction is done using the DWH Dumper tool which is a part of this project. To obtain the tool, download the ZIP from [Releases](https://github.com/google/dwh-migration-tools/releases/).
