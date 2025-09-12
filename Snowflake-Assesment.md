@@ -49,6 +49,20 @@ EXECUTABLE \
 
 This is an alternative to the basic extraction of `snowflake-lite`. The connector used is `snowflake`. Because the `snowflake` connector is not standalone, it needs to be combined with query logs to obtain all necessary data.
 
+An example command to extract metadata (without query logs) looks like this:
+
+```
+EXECUTABLE \
+    --assessment \
+    --connector snowflake \
+    --host HOST_NAME \
+    --user USER_NAME \
+    --role ROLE_NAME \
+    --warehouse WAREHOUSE \
+    --private-key-file PRIVATE_KEY_PATH \
+    --private-key-password PRIVATE_KEY_PASSWORD
+```
+
 ## Query Logs
 Since we used the `snowflake` connector, time series data was not extracted. We need to run DWH Dumper again, which will extract the time series data together with query logs.
 
