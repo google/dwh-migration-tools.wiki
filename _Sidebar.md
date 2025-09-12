@@ -1,4 +1,4 @@
 ### [Home](home)
- - [Assessment: Snowflake](snowflake-assesment)
+ - [Assessment: Snowflake](snowflake-assessment)
 
 
