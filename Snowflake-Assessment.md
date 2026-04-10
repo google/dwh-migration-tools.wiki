@@ -29,7 +29,7 @@ EXECUTABLE \
 
   * `EXECUTABLE` - the path to your `dwh-migration-dumper-starter` executable.
 
-  * `HOST_NAME` - the host name of your Snowflake instance. You can find this information in your Snowflake Account dashboard. It should be of the form “<account_name>.<region_id>.snowflakecomputing.com”.
+  * `HOST_NAME` - the host name of your Snowflake instance. You can find this information in your Snowflake Account dashboard. It should be of the form `<account_name>.<region_id>.snowflakecomputing.com`.
 
   * `USER_NAME` - username used for database connection. The specified user must have the “IMPORTED PRIVILEGES” access to the SNOWFLAKE database. You can refer to [Snowflake Documentation](https://docs.snowflake.com/en/sql-reference/account-usage#enabling-the-snowflake-database-usage-for-other-roles) for how to obtain access.
 
@@ -44,9 +44,9 @@ EXECUTABLE \
 3. Run the command. When it completes, this scenario is done and you will have successfully extracted metadata using the `snowflake` connector.
 
 ### Query Logs
-At this point we only used the `snowflake` connector, so time series data was not extracted. We need to run DWH Dumper again, which will extract the time series data together with query logs.
+At this point the metadata was extracted. Now we need to run DWH Dumper a second time, to extract the time series data together with query logs.
 
-The connector to use for query logs and time series data is `snowflake-logs`. The command looks like this:
+`snowflake-logs` is the connector to use for query logs and time series data. The command looks like this:
 
 ```
 EXECUTABLE \
