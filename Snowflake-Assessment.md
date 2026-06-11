@@ -33,7 +33,7 @@ EXECUTABLE \
 
   * `USER_NAME` - username used for database connection. The specified user must have the “IMPORTED PRIVILEGES” access to the SNOWFLAKE database. You can refer to [Snowflake Documentation](https://docs.snowflake.com/en/sql-reference/account-usage#enabling-the-snowflake-database-usage-for-other-roles) for how to obtain access.
 
-  * `ROLE_NAME` - (Optional) the user role when running the dwh-migration-dumper tool—for example, `ACCOUNTADMIN`.
+  * `ROLE_NAME` - (Highly Recommended) the user role when running the dwh-migration-dumper tool — for example, ACCOUNTADMIN. While technically optional if your default role has sufficient privileges, specifying this ensures the session has access to the `SNOWFLAKE.ACCOUNT_USAGE` schema.
 
   * `WAREHOUSE` - The warehouse used to run extraction. If you have multiple virtual warehouses, you can specify any of them. As long as you run the tool as `ACCOUNTADMIN` or a role with `IMPORTED PRIVILEGES`, you will get information from all the warehouses.
 
